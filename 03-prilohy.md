@@ -444,7 +444,7 @@ Príloha č. 15 je tabuľka „Údaje dodávateľa plynu o dodávke plynu všetk
 
 Tabuľka otvára súbor príloh č. 15 až 18, ktoré sú súčasťou návrhu ceny za dodávku plynu zraniteľným odberateľom v domácnosti (§ 17 ods. 2 písm. d)) aj mimo domácnosti (§ 19 ods. 2 písm. d)). Údaje o všetkých odberateľoch sú potrebné preto, lebo viaceré výpočty pracujú s podielom zraniteľných odberateľov na celkových nákladoch dodávateľa – napríklad pri cene za prepravu podľa § 18 ods. 4 a § 19 ods. 9 alebo pri cene za distribúciu podľa § 19 ods. 8 písm. b).
 
-Príloha č. 15 je uvedená aj v § 12 ods. 3; tento odkaz na prílohu s technickou dobou životnosti treba pri výklade posudzovať v spojení s prílohou č. 1, keďže príloha č. 15 obsahuje údaje o dodávke plynu.
+Príloha č. 15 je uvedená aj v § 12 ods. 3, podľa ktorého sa regulačné odpisy malých prevádzkovateľov distribučnej siete počítajú z doby technickej životnosti „podľa príloh č. 1 a 15“. Keďže príloha č. 15 doby technickej životnosti neobsahuje (obsahuje údaje o dodávke plynu), odkaz treba vykladať tak, že doba technickej životnosti sa určuje podľa prílohy č. 1.
 
 ### Príloha č. 16 k vyhláške č. 147/2024 Z. z.
 
